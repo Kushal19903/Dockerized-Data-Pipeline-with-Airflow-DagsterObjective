@@ -1,0 +1,47 @@
+# Environment files (keep example)
+.env*
+!.env.example
+
+# Python cache and build artifacts
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Airflow/Project logs and runtime state
+logs/
+.airflow/
+# Local Postgres data dirs (if any are bind-mounted; named volumes are fine)
+postgres_data/
+pgdata/
+
+# IDE/Editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test/coverage caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# Docker/Compose local overrides
+docker-compose.override.local.yml
+.env.override
+.env.development
+
