@@ -1,0 +1,18 @@
+name: stock-pipeline
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - apache-airflow==2.9.3
+      - apache-airflow-providers-postgres
+      - apache-airflow-providers-redis
+      - requests
+      - tenacity
+      - psycopg2-binary
+      - pandas
+      - python-dotenv
+      - SQLAlchemy
+

@@ -1,0 +1,20 @@
+services:
+  postgres:
+    environment:
+      POSTGRES_DB: airflow
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+    ports:
+      - "55432:5432"
+  airflow-webserver:
+    environment:
+      AIRFLOW__LOGGING__LOGGING_LEVEL: DEBUG
+      AIRFLOW__CORE__LOAD_EXAMPLES: "True"
+    ports:
+      - "18080:8080"
+  monitor:
+    environment:
+      PORT: 18000
+    ports:
+      - "18000:8000"
+
